@@ -121,26 +121,25 @@ export const caseStudies: CaseStudyMeta[] = [
     image: "/work/jackson/lf-final.jpg",
   },
   {
-    // Kept for the /work/greenstand deep-dive (linked from the Trust study);
-    // hidden from the grid so Greenstand shows once, as "Trust in the Loop".
+    // The full Greenstand study: brand system, Roots, admin console, and the
+    // token wallet. The Trust in the Loop study (above) is the AI-matching cut.
     slug: "greenstand",
-    hidden: true,
-    index: "04",
+    index: "05",
     title: "Greenstand",
     short: "Greenstand",
-    category: "Ecology / Non-profit",
+    category: "Design System & Wallet",
     summary:
-      "A token wallet and design system for a global tree-planting nonprofit, turning field data into a trustworthy, verifiable record of impact.",
+      "The brand system that became Roots, the admin console, and a mobile token wallet for a global, open-source tree-planting nonprofit, turning field data into a verifiable record of impact.",
     role: "Product design & design systems",
     year: "2021",
-    tags: ["Fintech", "Design system", "Figma"],
+    tags: ["Design system", "Mobile wallet", "Figma"],
     tint: "blush",
     status: "in-progress",
     image: "/work/greenstand/wallet-duo.jpg",
   },
   {
     slug: "uw-extension",
-    index: "05",
+    index: "06",
     title: "Modernizing the 4-H State Website",
     short: "4-H State",
     category: "Public Sector",
