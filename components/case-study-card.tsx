@@ -85,11 +85,13 @@ export function CaseStudyCard({ study }: { study: CaseStudyMeta }) {
   const base =
     "group block overflow-hidden rounded-3xl border border-line bg-gradient-to-br from-bg to-surface transition-all duration-300 hover:-translate-y-1 hover:border-line-strong hover:shadow-[0_24px_60px_-30px_rgba(0,0,0,0.6)] focus:outline-none";
 
+  const href = study.href ?? `/work/${study.slug}`;
+
   // Featured: wide tile, image + text side by side.
   if (study.featured) {
     return (
       <article className="md:col-span-2">
-        <Link href={`/work/${study.slug}`} className={cn(base, "grid md:grid-cols-2")}>
+        <Link href={href} className={cn(base, "grid md:grid-cols-2")}>
           <Media study={study} className="aspect-[16/11] md:aspect-auto md:h-full md:min-h-[340px]" />
           <div className="flex flex-col justify-between gap-8 p-8 sm:p-10">
             <div className="flex items-start justify-between gap-4">
@@ -114,7 +116,7 @@ export function CaseStudyCard({ study }: { study: CaseStudyMeta }) {
   // Standard: image on top, text below.
   return (
     <article>
-      <Link href={`/work/${study.slug}`} className={cn(base, "flex h-full flex-col")}>
+      <Link href={href} className={cn(base, "flex h-full flex-col")}>
         <Media study={study} className="aspect-[16/10]" />
         <div className="flex flex-1 flex-col p-7">
           <div className="flex items-start justify-between gap-4">

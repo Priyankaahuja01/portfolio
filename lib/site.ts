@@ -51,6 +51,8 @@ export type CaseStudyMeta = {
   gated?: boolean;
   featured?: boolean; // render as the wide feature tile
   image?: string; // /public path to the tile image; placeholder if absent
+  href?: string; // overrides the default /work/[slug] link (e.g. a bespoke page)
+  hidden?: boolean; // keep the data (for its detail route) but omit from the grid
 };
 
 /**
@@ -74,8 +76,23 @@ export const caseStudies: CaseStudyMeta[] = [
     image: "/work/wyoming/01-hero.jpg",
   },
   {
-    slug: "gestation-calculator",
+    slug: "greenstand-trust",
     index: "02",
+    title: "Trust in the Loop",
+    short: "Trust in the Loop",
+    category: "AI Product Design",
+    summary:
+      "Greenstand's AI proposes whether two field photos show the same tree, and a grower's payment rides on the reviewer being right. I designed the human verification layer: confidence states, structured overrides, and a learning loop where one correction sharpens matching across the fleet.",
+    role: "Product Designer & Researcher",
+    year: "2024",
+    tags: ["Human-AI trust", "Confidence design", "Design system", "0→1"],
+    tint: "forest",
+    status: "live",
+    image: "/work/greenstand/capture-matching.jpg",
+  },
+  {
+    slug: "gestation-calculator",
+    index: "03",
     title: "Livestock Gestation Calculator",
     short: "Gestation Calc",
     category: "iOS Concept",
@@ -89,7 +106,7 @@ export const caseStudies: CaseStudyMeta[] = [
   },
   {
     slug: "jackson-laboratory",
-    index: "03",
+    index: "04",
     title: "The Jackson Laboratory",
     short: "Jackson Lab",
     category: "Genomic Research",
@@ -104,7 +121,10 @@ export const caseStudies: CaseStudyMeta[] = [
     image: "/work/jackson/lf-final.jpg",
   },
   {
+    // Kept for the /work/greenstand deep-dive (linked from the Trust study);
+    // hidden from the grid so Greenstand shows once, as "Trust in the Loop".
     slug: "greenstand",
+    hidden: true,
     index: "04",
     title: "Greenstand",
     short: "Greenstand",

@@ -9,6 +9,7 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import { SiteSidebar } from "@/components/site-sidebar";
+import { AppMain } from "@/components/app-main";
 
 const plexSans = IBM_Plex_Sans({
   variable: "--font-plex-sans",
@@ -109,9 +110,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <SiteSidebar />
-        <main id="main" className="min-h-screen lg:pl-72">
-          {children}
-        </main>
+        <AppMain>{children}</AppMain>
       </body>
     </html>
   );

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { primaryNav, socialLinks, site } from "@/lib/site";
 import { cn } from "@/lib/cn";
+import { isImmersiveRoute } from "@/lib/immersive";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 const year = new Date().getFullYear();
@@ -128,6 +129,9 @@ export function SiteSidebar() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   useEffect(() => setOpen(false), [pathname]);
+
+  // Immersive case studies render full-screen with their own sidebar.
+  if (isImmersiveRoute(pathname)) return null;
 
   return (
     <>
