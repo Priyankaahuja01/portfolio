@@ -10,10 +10,10 @@ export default function Home() {
       {/* Intro */}
       <section>
         <p className="max-w-2xl font-display text-2xl leading-[1.32] text-ink sm:text-[2rem]">
-          Shaping accessible experiences for{" "}
-          <span className="text-accent">B2C</span>,{" "}
-          <span className="text-forest">B2B</span>, and{" "}
-          <span className="text-accent">higher-education</span> enterprises.
+          I design and build{" "}
+          <span className="text-accent">accessible products</span>, from{" "}
+          <span className="text-forest">0-to-1 crisis tools</span> to{" "}
+          <span className="text-accent">enterprise design systems</span>.
         </p>
       </section>
 
