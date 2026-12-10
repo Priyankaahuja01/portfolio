@@ -6,10 +6,10 @@ const visibleStudies = caseStudies.filter((s) => !s.hidden);
 
 export default function Home() {
   return (
-    <div className="mx-auto max-w-5xl px-6 py-16 sm:px-10 lg:px-14 lg:py-20">
+    <div className="mx-auto max-w-6xl px-6 py-16 sm:px-10 lg:px-14 lg:py-20">
       {/* Intro */}
       <section>
-        <p className="max-w-2xl font-display text-2xl leading-[1.32] text-ink sm:text-[2rem]">
+        <p className="max-w-4xl font-display text-2xl leading-[1.32] text-ink sm:text-[2rem]">
           I design and build{" "}
           <span className="text-accent">accessible products</span>, from{" "}
           <span className="text-forest">0-to-1 crisis tools</span> to{" "}
