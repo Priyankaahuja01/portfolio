@@ -9,9 +9,9 @@ export default function Home() {
     <div className="mx-auto max-w-5xl px-6 py-16 sm:px-10 lg:px-14 lg:py-20">
       {/* Intro */}
       <section>
-        <p className="max-w-3xl font-display text-3xl leading-[1.28] text-ink sm:text-[2.6rem]">
-          Hi, I&rsquo;m Priyanka, a product designer and developer shaping
-          accessible experiences for <span className="text-accent">B2C</span>,{" "}
+        <p className="max-w-2xl font-display text-2xl leading-[1.32] text-ink sm:text-[2rem]">
+          Shaping accessible experiences for{" "}
+          <span className="text-accent">B2C</span>,{" "}
           <span className="text-forest">B2B</span>, and{" "}
           <span className="text-accent">higher-education</span> enterprises.
         </p>
