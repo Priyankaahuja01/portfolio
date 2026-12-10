@@ -18,7 +18,7 @@ export default function Home() {
       </section>
 
       {/* Selected work */}
-      <section id="work" className="scroll-mt-24 pt-10">
+      <section id="work" className="scroll-mt-24 pt-12">
         <div className="flex items-end justify-between border-b border-line pb-6">
           <h2 className="font-display text-2xl text-ink">Selected work</h2>
           <p className="text-eyebrow uppercase text-muted">
