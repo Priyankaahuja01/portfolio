@@ -14,7 +14,12 @@ import { CaseStudyHero, type HeroMeta } from "@/components/case-study/case-study
 import { PasswordGate } from "@/components/case-study/password-gate";
 
 export function generateStaticParams() {
-  return caseStudies.map((study) => ({ slug: study.slug }));
+  // Only prerender studies that have an MDX file. Bespoke pages (e.g.
+  // /work/greenstand-trust) own their route, so they must NOT also be emitted
+  // here, or the same path is generated twice and the build conflicts.
+  return caseStudies
+    .filter((study) => getCaseStudySource(study.slug) !== null)
+    .map((study) => ({ slug: study.slug }));
 }
 
 export async function generateMetadata({
