@@ -9,6 +9,7 @@ import {
   StatRow,
   Points,
   Owned,
+  DeckLink,
 } from "./blocks";
 import {
   ColorTokens,
@@ -91,6 +92,7 @@ export const mdxComponents: MDXComponents = {
   StatRow,
   Points,
   Owned,
+  DeckLink,
   ColorTokens,
   TypeScale,
   GsOwned,
