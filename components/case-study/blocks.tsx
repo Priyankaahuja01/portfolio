@@ -99,10 +99,12 @@ export function DeckLink({
   href,
   label = "View the full deck",
   sub,
+  icon = "download",
 }: {
   href: string;
   label?: string;
   sub?: string;
+  icon?: "download" | "external";
 }) {
   return (
     <div className="mx-auto my-8 max-w-2xl">
@@ -123,9 +125,18 @@ export function DeckLink({
           strokeLinejoin="round"
           aria-hidden="true"
         >
-          <path d="M12 3v12" />
-          <path d="m7 10 5 5 5-5" />
-          <path d="M5 21h14" />
+          {icon === "external" ? (
+            <>
+              <path d="M7 17 17 7" />
+              <path d="M8 7h9v9" />
+            </>
+          ) : (
+            <>
+              <path d="M12 3v12" />
+              <path d="m7 10 5 5 5-5" />
+              <path d="M5 21h14" />
+            </>
+          )}
         </svg>
         {label}
       </a>

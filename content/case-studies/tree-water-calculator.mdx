@@ -1,0 +1,29 @@
+---
+title: "Wyoming Tree Watering Calculator"
+category: "Front-end Tool"
+summary: "A public, shipped tool that estimates how much supplemental water a mature tree needs, from a ZIP code and a canopy measurement, grounded in EPA WaterSense climate data."
+role: "Design & build (front-end)"
+timeline: "October 2026"
+team: "University of Wyoming Extension"
+tools: "JavaScript, HTML, CSS, EPA WaterSense data"
+---
+
+<Figure src="/work/tree-water/hero.jpg" alt="The Wyoming Tree Watering Calculator showing an estimate of 688 gallons every two weeks for a 30-foot canopy in ZIP 82070, Laramie" plain />
+
+<Lede>"How much should I water my tree?" is a question Wyoming homeowners actually ask UW Extension. I turned the answer into a tool: enter your ZIP code and your tree's canopy diameter, and it estimates the supplemental water a mature tree needs during the hottest part of the season.</Lede>
+
+<DeckLink href="https://wyoextension.org/garden/how-much-water-does-my-mature-tree-need/" label="Open the live calculator" sub="Live on the UW Extension site" icon="external" />
+
+I designed and built it in JavaScript, HTML, and CSS, and it ships on the University of Wyoming Extension site.
+
+## How it works
+
+Two inputs, nothing else to learn: a **ZIP code** and the tree's **canopy diameter**, measured straight across the dripline. From the ZIP, the tool pulls peak-month evapotranspiration and average rainfall from the EPA WaterSense Water Budget Data Finder, then works out the supplemental water the root zone needs and returns a plain answer, for example 688 gallons every two weeks for a 30-foot canopy in Laramie.
+
+The math is never hidden. A "how this estimate is calculated" panel shows every step, evapotranspiration minus rainfall, root-zone area, and the water-use factor, so the number is transparent rather than a black box. An optional control lets people adjust for a drier or wetter year than average.
+
+<Note>It is honest about its limits. The tool says up front that it is a rough estimate for educational purposes, not a watering prescription, because real needs vary with soil, species, wind, shade, and competition from turf.</Note>
+
+## Why it matters
+
+A homeowner gets a specific, defensible number from two inputs, and UW Extension gets to answer a common question at scale instead of one email at a time. It is a small tool that does one real job well: built on public data, and shipped where the people who need it already look.
